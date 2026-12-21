@@ -1,15 +1,16 @@
 {
-  "lastSynced": "2026-12-21T01:15:29.171Z",
+  "lastSynced": "2026-12-21T07:18:30.670Z",
   "sources": {
     "modrinth": {
       "status": "success",
       "count": 9,
-      "lastSuccess": "2026-12-21T01:15:29.171Z"
+      "lastSuccess": "2026-12-21T07:18:30.670Z"
     },
     "spigot": {
-      "status": "success",
+      "status": "error",
       "count": 44,
-      "lastSuccess": "2026-12-21T01:15:29.171Z"
+      "lastSuccess": "2026-12-21T01:15:29.171Z",
+      "note": "SpigotMC fetch failed (Cloudflare or network). Previous data retained."
     }
   },
   "resources": [
@@ -1155,7 +1156,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 3937,
+      "downloads": 3958,
       "published": "2026-09-23T06:47:33.595644Z",
       "updated": "2026-12-11T22:53:31.875909Z",
       "url": "https://modrinth.com/project/donut-shop-itzbrezz",
@@ -1318,7 +1319,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 425,
+      "downloads": 427,
       "published": "2026-10-08T11:33:06.859961Z",
       "updated": "2026-10-08T13:57:12.135498Z",
       "url": "https://modrinth.com/project/nightvision-kingbrezz",
@@ -1473,7 +1474,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 233,
+      "downloads": 234,
       "published": "2026-09-29T23:27:30.922269Z",
       "updated": "2026-09-29T23:33:58.740808Z",
       "url": "https://modrinth.com/project/clearlag-kingbrezz",
@@ -1511,7 +1512,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 689,
+      "downloads": 692,
       "published": "2026-09-28T21:19:40.431311Z",
       "updated": "2026-09-28T21:21:35.165404Z",
       "url": "https://modrinth.com/project/zantifreecam",
