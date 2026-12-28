@@ -1,15 +1,16 @@
 {
-  "lastSynced": "2026-12-28T06:25:42.433Z",
+  "lastSynced": "2026-12-28T17:46:26.625Z",
   "sources": {
     "modrinth": {
       "status": "success",
       "count": 9,
-      "lastSuccess": "2026-12-28T06:25:42.433Z"
+      "lastSuccess": "2026-12-28T17:46:26.625Z"
     },
     "spigot": {
-      "status": "success",
+      "status": "error",
       "count": 46,
-      "lastSuccess": "2026-12-28T06:25:42.433Z"
+      "lastSuccess": "2026-12-28T06:25:42.433Z",
+      "note": "SpigotMC fetch failed (Cloudflare or network). Previous data retained."
     }
   },
   "resources": [
@@ -1206,7 +1207,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 4755,
+      "downloads": 4812,
       "published": "2026-09-23T06:47:33.595644Z",
       "updated": "2026-12-26T10:59:22.748495Z",
       "url": "https://modrinth.com/project/donut-shop-itzbrezz",
@@ -1263,7 +1264,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 103,
+      "downloads": 110,
       "published": "2026-09-01T21:39:17.465906Z",
       "updated": "2026-12-26T09:09:39.289462Z",
       "url": "https://modrinth.com/project/illegalstack",
@@ -1364,7 +1365,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 60,
+      "downloads": 62,
       "published": "2026-10-08T14:24:52.660471Z",
       "updated": "2026-10-09T09:54:58.620523Z",
       "url": "https://modrinth.com/project/antiadvertising",
@@ -1426,7 +1427,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 486,
+      "downloads": 488,
       "published": "2026-10-08T11:33:06.859961Z",
       "updated": "2026-10-08T13:57:12.135498Z",
       "url": "https://modrinth.com/project/nightvision-kingbrezz",
@@ -1581,7 +1582,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 263,
+      "downloads": 264,
       "published": "2026-09-29T23:27:30.922269Z",
       "updated": "2026-09-29T23:33:58.740808Z",
       "url": "https://modrinth.com/project/clearlag-kingbrezz",
@@ -1619,7 +1620,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 748,
+      "downloads": 753,
       "published": "2026-09-28T21:19:40.431311Z",
       "updated": "2026-09-28T21:21:35.165404Z",
       "url": "https://modrinth.com/project/zantifreecam",
