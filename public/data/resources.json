@@ -1,15 +1,16 @@
 {
-  "lastSynced": "2026-12-30T15:06:06.344Z",
+  "lastSynced": "2026-12-30T21:21:17.540Z",
   "sources": {
     "modrinth": {
       "status": "success",
       "count": 10,
-      "lastSuccess": "2026-12-30T15:06:06.344Z"
+      "lastSuccess": "2026-12-30T21:21:17.540Z"
     },
     "spigot": {
-      "status": "success",
+      "status": "error",
       "count": 48,
-      "lastSuccess": "2026-12-30T15:06:06.344Z"
+      "lastSuccess": "2026-12-30T15:06:06.344Z",
+      "note": "SpigotMC fetch failed (Cloudflare or network). Previous data retained."
     }
   },
   "resources": [
@@ -1264,7 +1265,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 772,
+      "downloads": 781,
       "published": "2026-09-28T21:19:40.431311Z",
       "updated": "2026-12-29T17:48:00.868487Z",
       "url": "https://modrinth.com/project/zantifreecam",
@@ -1318,7 +1319,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 131,
+      "downloads": 134,
       "published": "2026-10-06T15:16:57.280867Z",
       "updated": "2026-12-29T17:09:09.472522Z",
       "url": "https://modrinth.com/project/zantivpn",
@@ -1369,7 +1370,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 5025,
+      "downloads": 5062,
       "published": "2026-09-23T06:47:33.595644Z",
       "updated": "2026-12-26T10:59:22.748495Z",
       "url": "https://modrinth.com/project/donut-shop-itzbrezz",
@@ -1426,7 +1427,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 133,
+      "downloads": 138,
       "published": "2026-09-01T21:39:17.465906Z",
       "updated": "2026-12-26T09:09:39.289462Z",
       "url": "https://modrinth.com/project/illegalstack",
@@ -1589,7 +1590,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 502,
+      "downloads": 503,
       "published": "2026-10-08T11:33:06.859961Z",
       "updated": "2026-10-08T13:57:12.135498Z",
       "url": "https://modrinth.com/project/nightvision-kingbrezz",
@@ -1695,7 +1696,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 267,
+      "downloads": 272,
       "published": "2026-09-29T23:27:30.922269Z",
       "updated": "2026-09-29T23:33:58.740808Z",
       "url": "https://modrinth.com/project/clearlag-kingbrezz",
