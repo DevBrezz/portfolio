@@ -1,15 +1,16 @@
 {
-  "lastSynced": "2026-12-31T10:50:46.804Z",
+  "lastSynced": "2026-12-31T18:43:30.126Z",
   "sources": {
     "modrinth": {
       "status": "success",
       "count": 10,
-      "lastSuccess": "2026-12-31T10:50:46.804Z"
+      "lastSuccess": "2026-12-31T18:43:30.127Z"
     },
     "spigot": {
-      "status": "success",
+      "status": "error",
       "count": 48,
-      "lastSuccess": "2026-12-31T10:50:46.804Z"
+      "lastSuccess": "2026-12-31T10:50:46.804Z",
+      "note": "SpigotMC fetch failed (Cloudflare or network). Previous data retained."
     }
   },
   "resources": [
@@ -1264,7 +1265,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 788,
+      "downloads": 791,
       "published": "2026-09-28T21:19:40.431311Z",
       "updated": "2026-12-29T17:48:00.868487Z",
       "url": "https://modrinth.com/project/zantifreecam",
@@ -1318,7 +1319,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 134,
+      "downloads": 135,
       "published": "2026-10-06T15:16:57.280867Z",
       "updated": "2026-12-29T17:09:09.472522Z",
       "url": "https://modrinth.com/project/zantivpn",
@@ -1369,7 +1370,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 5107,
+      "downloads": 5150,
       "published": "2026-09-23T06:47:33.595644Z",
       "updated": "2026-12-26T10:59:22.748495Z",
       "url": "https://modrinth.com/project/donut-shop-itzbrezz",
@@ -1426,7 +1427,7 @@
         "26.4"
       ],
       "version": "latest",
-      "downloads": 153,
+      "downloads": 163,
       "published": "2026-09-01T21:39:17.465906Z",
       "updated": "2026-12-26T09:09:39.289462Z",
       "url": "https://modrinth.com/project/illegalstack",
@@ -1527,7 +1528,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 67,
+      "downloads": 68,
       "published": "2026-10-08T14:24:52.660471Z",
       "updated": "2026-10-09T09:54:58.620523Z",
       "url": "https://modrinth.com/project/antiadvertising",
@@ -1589,7 +1590,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 504,
+      "downloads": 507,
       "published": "2026-10-08T11:33:06.859961Z",
       "updated": "2026-10-08T13:57:12.135498Z",
       "url": "https://modrinth.com/project/nightvision-kingbrezz",
@@ -1660,7 +1661,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 222,
+      "downloads": 223,
       "published": "2026-09-30T06:52:17.802504Z",
       "updated": "2026-09-30T06:57:18.919692Z",
       "url": "https://modrinth.com/project/antilag-kingbrezz",
@@ -1695,7 +1696,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 273,
+      "downloads": 275,
       "published": "2026-09-29T23:27:30.922269Z",
       "updated": "2026-09-29T23:33:58.740808Z",
       "url": "https://modrinth.com/project/clearlag-kingbrezz",
@@ -1733,7 +1734,7 @@
         "26.3"
       ],
       "version": "latest",
-      "downloads": 117,
+      "downloads": 119,
       "published": "2026-09-20T06:43:04.881331Z",
       "updated": "2026-09-20T06:48:13.657436Z",
       "url": "https://modrinth.com/project/claimcore-itzbrezz",
